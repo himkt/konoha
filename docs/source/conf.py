@@ -14,14 +14,12 @@
 # sys.path.insert(0, os.path.abspath('.'))
 
 import os
-from importlib import metadata
 
 on_rtd = os.environ.get("READTHEDOCS", None) == "True"
 
 # -- Project information -----------------------------------------------------
 
 project = "konoha"
-version = metadata.version(project)
 copyright = "2020, himkt"
 author = "himkt"
 
@@ -51,3 +49,8 @@ exclude_patterns = []
 #
 if not on_rtd:
     html_theme = "pydata_sphinx_theme"
+
+# Add any paths that contain custom static files (such as style sheets) here,
+# relative to this directory. They are copied after the builtin static files,
+# so a file named "default.css" will overwrite the builtin "default.css".
+html_static_path = ["_static"]

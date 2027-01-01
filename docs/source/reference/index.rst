@@ -7,5 +7,6 @@ API Reference
     word_tokenizer
     sentence_tokenizer
     word_tokenizers/index
+    konoha_token
     data/index
     api/index
